@@ -4,7 +4,7 @@
 
 Name: ebpf_exporter
 Version: 2.5.1
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Prometheus exporter for custom eBPF metrics
 License: MIT
 URL:     https://github.com/cloudflare/ebpf_exporter
@@ -56,5 +56,8 @@ exit 0
 %config(noreplace) %{_sysconfdir}/prometheus/%{name}.yml
 
 %changelog
-* Thu Apr 06 2026 Ivan Garcia <igarcia@cloudox.org> - 2.5.1
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 2.5.1-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Mon Apr 06 2026 Ivan Garcia <igarcia@cloudox.org> - 2.5.1-1
 - Initial packaging for the 2.5.1 branch

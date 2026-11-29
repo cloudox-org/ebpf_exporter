@@ -1,8 +1,8 @@
-# EBPF Exporter
+# eBPF Exporter
 
 [![RPM builds for EL8, EL9 and EL10](https://github.com/cloudox-org/ebpf_exporter/actions/workflows/rpm-build.yml/badge.svg?branch=main)](https://github.com/cloudox-org/ebpf_exporter/actions/workflows/rpm-build.yml)
 
-EBPF Exporter RPM builds for EL8,EL9 and EL10
+eBPF Exporter RPM builds for EL8, EL9 and EL10
 
 RPM repo available here:
 
